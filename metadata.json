@@ -1,0 +1,5 @@
+{
+  "name": "SilentSignals AI",
+  "description": "An AI-powered early disease detection system that predicts risks for silent conditions like diabetes and hypertension using Gemini AI.",
+  "requestFramePermissions": []
+}
